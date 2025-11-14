@@ -4,7 +4,7 @@ export default function Experiences() {
   const experiences = [
     {
       date: "Octobre 2024 - En cours",
-      type: "Développeur Web (temps partiel)",
+      type: "Développeur Web",
       entreprise: "DailyLearning",
       theme: "Développement Front-end & Maquettes",
       link: "https://dailylearning.org",

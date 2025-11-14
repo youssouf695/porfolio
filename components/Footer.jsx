@@ -19,7 +19,7 @@ export default function Footer() {
             </a>
   
             <a
-              href="mailto:youssoufjordannjupuen@gmail.com"
+              href="mailto:youssoufanjupuen@gmail.com"
               className="hover:text-white transition"
             >
               Email
